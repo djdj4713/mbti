@@ -1,5 +1,15 @@
 body{
     font-family: 'Noto Sans KR' , sans-serif;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    /* 한글 단어별 줄 바꿈 */
+    word-break: keep-all;
+}
+
+
+/* 모든 이미지 블럭 요소로 변경 */
+img{
+    display: block;
 }
 
 .page-title {
